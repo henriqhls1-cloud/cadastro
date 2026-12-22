@@ -1,0 +1,808 @@
+{
+  "nome": "cadastro",
+  "versao": "0.1.1",
+  "icone": "logo.ico",
+  "ponto_entrada": "main.py",
+  "modo": "release",
+  "console": false,
+  "dependencias": [
+    "altgraph==0.17.5",
+    "cffi==2.1.1",
+    "Jinja2==3.1.6",
+    "MarkupSafe==3.0.4",
+    "packaging==26.4",
+    "pefile==2024.8.26",
+    "pycparser==3.12",
+    "pyinstaller==6.22.3",
+    "pyinstaller-hooks-contrib==2026.11",
+    "pyinstaller_versionfile==3.1.0",
+    "PyNaCl==1.6.2",
+    "pywin32-ctypes==0.2.3",
+    "PyYAML==6.0.5",
+    "setuptools==84.2.1",
+    "wheel==0.48.0"
+  ],
+  "requirements": [
+    "altgraph==0.17.5",
+    "cffi==2.1.1",
+    "Jinja2==3.1.6",
+    "MarkupSafe==3.0.4",
+    "packaging==26.4",
+    "pefile==2024.8.26",
+    "pycparser==3.12",
+    "pyinstaller==6.22.3",
+    "pyinstaller-hooks-contrib==2026.11",
+    "pyinstaller_versionfile==3.1.0",
+    "PyNaCl==1.6.2",
+    "pywin32-ctypes==0.2.3",
+    "PyYAML==6.0.5",
+    "setuptools==84.2.1",
+    "wheel==0.48.0"
+  ],
+  "hidden_imports": [
+    "pip",
+    "pip._internal.build_env",
+    "pip._internal.cache",
+    "pip._internal.cli",
+    "pip._internal.cli.autocompletion",
+    "pip._internal.cli.base_command",
+    "pip._internal.cli.cmdoptions",
+    "pip._internal.cli.command_context",
+    "pip._internal.cli.index_command",
+    "pip._internal.cli.main",
+    "pip._internal.cli.main_parser",
+    "pip._internal.cli.parser",
+    "pip._internal.cli.progress_bars",
+    "pip._internal.cli.req_command",
+    "pip._internal.cli.spinners",
+    "pip._internal.cli.status_codes",
+    "pip._internal.commands",
+    "pip._internal.commands.search",
+    "pip._internal.configuration",
+    "pip._internal.distributions",
+    "pip._internal.distributions.base",
+    "pip._internal.distributions.installed",
+    "pip._internal.distributions.sdist",
+    "pip._internal.distributions.wheel",
+    "pip._internal.exceptions",
+    "pip._internal.index.collector",
+    "pip._internal.index.package_finder",
+    "pip._internal.locations",
+    "pip._internal.metadata",
+    "pip._internal.metadata.base",
+    "pip._internal.models.candidate",
+    "pip._internal.models.direct_url",
+    "pip._internal.models.format_control",
+    "pip._internal.models.index",
+    "pip._internal.models.installation_report",
+    "pip._internal.models.link",
+    "pip._internal.models.scheme",
+    "pip._internal.models.search_scope",
+    "pip._internal.models.selection_prefs",
+    "pip._internal.models.target_python",
+    "pip._internal.models.wheel",
+    "pip._internal.network.auth",
+    "pip._internal.network.cache",
+    "pip._internal.network.download",
+    "pip._internal.network.lazy_wheel",
+    "pip._internal.network.session",
+    "pip._internal.network.utils",
+    "pip._internal.network.xmlrpc",
+    "pip._internal.operations.build.build_tracker",
+    "pip._internal.operations.build.metadata",
+    "pip._internal.operations.build.metadata_editable",
+    "pip._internal.operations.build.metadata_legacy",
+    "pip._internal.operations.build.wheel",
+    "pip._internal.operations.build.wheel_editable",
+    "pip._internal.operations.build.wheel_legacy",
+    "pip._internal.operations.check",
+    "pip._internal.operations.freeze",
+    "pip._internal.operations.install.editable_legacy",
+    "pip._internal.operations.install.wheel",
+    "pip._internal.operations.prepare",
+    "pip._internal.pyproject",
+    "pip._internal.req",
+    "pip._internal.req.constructors",
+    "pip._internal.req.req_file",
+    "pip._internal.req.req_install",
+    "pip._internal.req.req_set",
+    "pip._internal.req.req_uninstall",
+    "pip._internal.resolution.base",
+    "pip._internal.resolution.legacy.resolver",
+    "pip._internal.resolution.resolvelib.provider",
+    "pip._internal.resolution.resolvelib.reporter",
+    "pip._internal.resolution.resolvelib.resolver",
+    "pip._internal.self_outdated_check",
+    "pip._internal.utils",
+    "pip._internal.utils._jaraco_text",
+    "pip._internal.utils._log",
+    "pip._internal.utils.compat",
+    "pip._internal.utils.compatibility_tags",
+    "pip._internal.utils.deprecation",
+    "pip._internal.utils.direct_url_helpers",
+    "pip._internal.utils.egg_link",
+    "pip._internal.utils.encoding",
+    "pip._internal.utils.entrypoints",
+    "pip._internal.utils.filesystem",
+    "pip._internal.utils.filetypes",
+    "pip._internal.utils.glibc",
+    "pip._internal.utils.hashes",
+    "pip._internal.utils.logging",
+    "pip._internal.utils.misc",
+    "pip._internal.utils.packaging",
+    "pip._internal.utils.retry",
+    "pip._internal.utils.setuptools_build",
+    "pip._internal.utils.subprocess",
+    "pip._internal.utils.temp_dir",
+    "pip._internal.utils.unpacking",
+    "pip._internal.utils.urls",
+    "pip._internal.utils.virtualenv",
+    "pip._internal.utils.wheel",
+    "pip._internal.vcs",
+    "pip._internal.vcs.bazaar",
+    "pip._internal.vcs.git",
+    "pip._internal.vcs.mercurial",
+    "pip._internal.vcs.subversion",
+    "pip._internal.vcs.versioncontrol",
+    "pip._internal.wheel_builder",
+    "pip._vendor",
+    "pip._vendor.cachecontrol",
+    "pip._vendor.cachecontrol.adapter",
+    "pip._vendor.cachecontrol.cache",
+    "pip._vendor.cachecontrol.caches",
+    "pip._vendor.cachecontrol.caches.file_cache",
+    "pip._vendor.cachecontrol.caches.redis_cache",
+    "pip._vendor.cachecontrol.controller",
+    "pip._vendor.cachecontrol.filewrapper",
+    "pip._vendor.cachecontrol.heuristics",
+    "pip._vendor.cachecontrol.serialize",
+    "pip._vendor.cachecontrol.wrapper",
+    "pip._vendor.certifi",
+    "pip._vendor.distlib.scripts",
+    "pip._vendor.distlib.util",
+    "pip._vendor.packaging",
+    "pip._vendor.packaging.markers",
+    "pip._vendor.packaging.requirements",
+    "pip._vendor.packaging.specifiers",
+    "pip._vendor.packaging.tags",
+    "pip._vendor.packaging.utils",
+    "pip._vendor.packaging.version",
+    "pip._vendor.pkg_resources",
+    "pip._vendor.platformdirs",
+    "pip._vendor.platformdirs.android",
+    "pip._vendor.platformdirs.macos",
+    "pip._vendor.platformdirs.unix",
+    "pip._vendor.platformdirs.windows",
+    "pip._vendor.pygments",
+    "pip._vendor.pygments.cmdline",
+    "pip._vendor.pygments.console",
+    "pip._vendor.pygments.filter",
+    "pip._vendor.pygments.filters",
+    "pip._vendor.pygments.formatter",
+    "pip._vendor.pygments.formatters",
+    "pip._vendor.pygments.formatters._mapping",
+    "pip._vendor.pygments.formatters.latex",
+    "pip._vendor.pygments.formatters.terminal",
+    "pip._vendor.pygments.formatters.terminal256",
+    "pip._vendor.pygments.lexer",
+    "pip._vendor.pygments.lexers",
+    "pip._vendor.pygments.lexers._mapping",
+    "pip._vendor.pygments.lexers.special",
+    "pip._vendor.pygments.modeline",
+    "pip._vendor.pygments.plugin",
+    "pip._vendor.pygments.regexopt",
+    "pip._vendor.pygments.style",
+    "pip._vendor.pygments.styles",
+    "pip._vendor.pygments.styles._mapping",
+    "pip._vendor.pygments.token",
+    "pip._vendor.pygments.util",
+    "pip._vendor.pyproject_hooks",
+    "pip._vendor.requests",
+    "pip._vendor.requests.adapters",
+    "pip._vendor.requests.auth",
+    "pip._vendor.requests.exceptions",
+    "pip._vendor.requests.models",
+    "pip._vendor.requests.structures",
+    "pip._vendor.requests.utils",
+    "pip._vendor.resolvelib",
+    "pip._vendor.resolvelib.providers",
+    "pip._vendor.resolvelib.reporters",
+    "pip._vendor.resolvelib.resolvers",
+    "pip._vendor.resolvelib.structs",
+    "pip._vendor.rich",
+    "pip._vendor.rich._inspect",
+    "pip._vendor.rich._null_file",
+    "pip._vendor.rich._win32_console",
+    "pip._vendor.rich._windows_renderer",
+    "pip._vendor.rich.cells",
+    "pip._vendor.rich.color",
+    "pip._vendor.rich.columns",
+    "pip._vendor.rich.console",
+    "pip._vendor.rich.containers",
+    "pip._vendor.rich.highlighter",
+    "pip._vendor.rich.json",
+    "pip._vendor.rich.logging",
+    "pip._vendor.rich.markdown",
+    "pip._vendor.rich.markup",
+    "pip._vendor.rich.measure",
+    "pip._vendor.rich.padding",
+    "pip._vendor.rich.panel",
+    "pip._vendor.rich.pretty",
+    "pip._vendor.rich.progress",
+    "pip._vendor.rich.repr",
+    "pip._vendor.rich.segment",
+    "pip._vendor.rich.style",
+    "pip._vendor.rich.styled",
+    "pip._vendor.rich.syntax",
+    "pip._vendor.rich.table",
+    "pip._vendor.rich.text",
+    "pip._vendor.rich.traceback",
+    "pip._vendor.rich.tree",
+    "pip._vendor.typing_extensions",
+    "pip._vendor.urllib3",
+    "pip._vendor.urllib3.connectionpool",
+    "pip._vendor.urllib3.contrib",
+    "pip._vendor.urllib3.contrib.socks",
+    "pip._vendor.urllib3.exceptions",
+    "pip._vendor.urllib3.fields",
+    "pip._vendor.urllib3.filepost",
+    "pip._vendor.urllib3.poolmanager",
+    "pip._vendor.urllib3.util",
+    "pip._vendor.urllib3.util.retry",
+    "pip._vendor.urllib3.util.ssl_",
+    "PyInstaller",
+    "PyInstaller._shared_with_waf",
+    "PyInstaller.archive.readers",
+    "PyInstaller.archive.writers",
+    "PyInstaller.building",
+    "PyInstaller.building.api",
+    "PyInstaller.building.build_main",
+    "PyInstaller.building.datastruct",
+    "PyInstaller.building.icon",
+    "PyInstaller.building.makespec",
+    "PyInstaller.building.osx",
+    "PyInstaller.building.splash",
+    "PyInstaller.building.templates",
+    "PyInstaller.building.utils",
+    "PyInstaller.compat",
+    "PyInstaller.config",
+    "PyInstaller.configure",
+    "PyInstaller.depend",
+    "PyInstaller.depend.analysis",
+    "PyInstaller.depend.bindepend",
+    "PyInstaller.depend.bytecode",
+    "PyInstaller.depend.dylib",
+    "PyInstaller.depend.imphook",
+    "PyInstaller.depend.imphookapi",
+    "PyInstaller.depend.utils",
+    "PyInstaller.exceptions",
+    "PyInstaller.lib.modulegraph.find_modules",
+    "PyInstaller.lib.modulegraph.modulegraph",
+    "PyInstaller.loader.pyimod01_archive",
+    "PyInstaller.log",
+    "PyInstaller.utils",
+    "PyInstaller.utils.hooks",
+    "PyInstaller.utils.hooks.conda",
+    "PyInstaller.utils.hooks.gi",
+    "PyInstaller.utils.hooks.qt",
+    "PyInstaller.utils.hooks.setuptools",
+    "PyInstaller.utils.hooks.tcl_tk",
+    "PyInstaller.utils.misc",
+    "PyInstaller.utils.osx",
+    "PyInstaller.utils.tests",
+    "PyInstaller.utils.win32",
+    "_distutils_hack",
+    "_distutils_hack.override",
+    "_pyinstaller_hooks_contrib",
+    "_pyinstaller_hooks_contrib.compat",
+    "_pyinstaller_hooks_contrib.utils",
+    "_pyinstaller_hooks_contrib.utils.mypy",
+    "_pyinstaller_hooks_contrib.utils.nvidia_cuda",
+    "_pyinstaller_hooks_contrib.utils.vtkmodules",
+    "altgraph",
+    "altgraph.Graph",
+    "altgraph.GraphUtil",
+    "altgraph.ObjectGraph",
+    "jinja2",
+    "jinja2.exceptions",
+    "markupsafe",
+    "ordlookup",
+    "packaging",
+    "packaging.licenses",
+    "packaging.markers",
+    "packaging.requirements",
+    "packaging.specifiers",
+    "packaging.tags",
+    "packaging.utils",
+    "packaging.version",
+    "pefile",
+    "pyinstaller_versionfile",
+    "pyinstaller_versionfile.exceptions",
+    "pyinstaller_versionfile.metadata",
+    "pyinstaller_versionfile.writer",
+    "setuptools",
+    "setuptools._importlib",
+    "setuptools._path",
+    "setuptools._vendor.packaging",
+    "setuptools._vendor.six",
+    "setuptools.archive_util",
+    "setuptools.command",
+    "setuptools.command.bdist_wheel",
+    "setuptools.command.egg_info",
+    "setuptools.command.sdist",
+    "setuptools.command.setopt",
+    "setuptools.config",
+    "setuptools.discovery",
+    "setuptools.dist",
+    "setuptools.errors",
+    "setuptools.extension",
+    "setuptools.extern.six",
+    "setuptools.glob",
+    "setuptools.warnings",
+    "win32ctypes",
+    "win32ctypes.core",
+    "win32ctypes.core._winerrors",
+    "win32ctypes.core.compat",
+    "win32ctypes.pywin32",
+    "win32ctypes.pywin32.pywintypes",
+    "win32ctypes.pywin32.win32api",
+    "win32ctypes.pywin32.win32cred",
+    "yaml",
+    "yaml._yaml",
+    "_cffi_backend",
+    "cffi",
+    "cffi._cffi_gen_src",
+    "cffi._shimmed_dist_utils",
+    "cffi.api",
+    "nacl",
+    "nacl._sodium",
+    "nacl.bindings",
+    "nacl.bindings.crypto_aead",
+    "nacl.bindings.crypto_box",
+    "nacl.bindings.crypto_core",
+    "nacl.bindings.crypto_generichash",
+    "nacl.bindings.crypto_hash",
+    "nacl.bindings.crypto_kx",
+    "nacl.bindings.crypto_pwhash",
+    "nacl.bindings.crypto_scalarmult",
+    "nacl.bindings.crypto_secretbox",
+    "nacl.bindings.crypto_secretstream",
+    "nacl.bindings.crypto_shorthash",
+    "nacl.bindings.crypto_sign",
+    "nacl.bindings.randombytes",
+    "nacl.bindings.sodium_core",
+    "nacl.bindings.utils",
+    "nacl.encoding",
+    "nacl.exceptions",
+    "nacl.public",
+    "nacl.utils",
+    "pip._internal.build_env.base",
+    "pip._internal.build_env.installer",
+    "pip._internal.build_env.noop",
+    "pip._internal.build_env.venv",
+    "pip._internal.build_env.virtual",
+    "pip._internal.commands.install",
+    "pip._internal.exceptions._base",
+    "pip._internal.exceptions.build",
+    "pip._internal.exceptions.hashes",
+    "pip._internal.exceptions.network",
+    "pip._internal.exceptions.pyproject",
+    "pip._internal.exceptions.uninstall",
+    "pip._internal.exceptions.wheel",
+    "pip._internal.metadata.direct_references",
+    "pip._internal.models.release_control",
+    "pip._internal.req.pep723",
+    "pip._internal.req.req_dependency_group",
+    "pip._internal.utils.datetime",
+    "pip._internal.utils.pylock",
+    "pip._vendor.packaging.dependency_groups",
+    "pip._vendor.packaging.direct_url",
+    "pip._vendor.packaging.errors",
+    "pip._vendor.packaging.pylock",
+    "pip._vendor.platformdirs.api",
+    "pip._vendor.platformdirs.ios",
+    "pip._vendor.platformdirs.testing",
+    "pip._vendor.rich._unicode_data",
+    "pip._vendor.rich._unicode_data._versions",
+    "pip._vendor.rich.live",
+    "pip._vendor.rich.theme",
+    "pip._vendor.tomli_w._writer",
+    "pip._vendor.urllib3._collections",
+    "pip._vendor.urllib3.connection",
+    "pycparser",
+    "pycparser.lextab",
+    "pycparser.yacctab",
+    "setuptools.command.build_ext",
+    "setuptools.command.build_py",
+    "wheel",
+    "wheel.macosx_libfile",
+    "wheel.wheelfile",
+    "setuptools._distutils",
+    "setuptools._vendor",
+    "setuptools.logging"
+  ],
+  "collect_submodules": [],
+  "collect_all": [],
+  "extra_deps": [],
+  "add_data": [
+    {
+      "origem": "CHANGELOG.md",
+      "destino": "."
+    },
+    {
+      "origem": "README.md",
+      "destino": "."
+    },
+    {
+      "origem": "logo.ico",
+      "destino": "."
+    },
+    {
+      "origem": "logo.png",
+      "destino": "."
+    },
+    {
+      "origem": "requirements.txt",
+      "destino": "."
+    },
+    {
+      "origem": ".hen/index.db",
+      "destino": ".hen"
+    },
+    {
+      "origem": ".hen/projeto.json",
+      "destino": ".hen"
+    },
+    {
+      "origem": ".hen/tarefas.json",
+      "destino": ".hen"
+    },
+    {
+      "origem": ".hen/executavel/executavel.json",
+      "destino": ".hen/executavel"
+    },
+    {
+      "origem": ".hen/executavel/requirements.txt",
+      "destino": ".hen/executavel"
+    },
+    {
+      "origem": ".hen/ia/chat_historico.json",
+      "destino": ".hen/ia"
+    },
+    {
+      "origem": ".hen/ia/dependencias.json",
+      "destino": ".hen/ia"
+    },
+    {
+      "origem": ".hen/release/release.json",
+      "destino": ".hen/release"
+    },
+    {
+      "origem": ".hen/release/requirements.txt",
+      "destino": ".hen/release"
+    },
+    {
+      "origem": ".hen/sac/README.md",
+      "destino": ".hen/sac"
+    },
+    {
+      "origem": ".hen/sac/decisoes.md",
+      "destino": ".hen/sac"
+    },
+    {
+      "origem": ".hen/sac/projeto.md",
+      "destino": ".hen/sac"
+    },
+    {
+      "origem": ".hen/sac/_dados_/alertas.md",
+      "destino": ".hen/sac/_dados_"
+    },
+    {
+      "origem": ".hen/sac/_dados_/arquitetura.md",
+      "destino": ".hen/sac/_dados_"
+    },
+    {
+      "origem": ".hen/sac/_dados_/estado.json",
+      "destino": ".hen/sac/_dados_"
+    },
+    {
+      "origem": ".hen/sac/_dados_/grafo.json",
+      "destino": ".hen/sac/_dados_"
+    },
+    {
+      "origem": ".hen/sac/_dados_/historico.md",
+      "destino": ".hen/sac/_dados_"
+    },
+    {
+      "origem": ".hen/sac/_dados_/indice.json",
+      "destino": ".hen/sac/_dados_"
+    },
+    {
+      "origem": ".hen/sac/_dados_/modulos.json",
+      "destino": ".hen/sac/_dados_"
+    },
+    {
+      "origem": ".venv/pyvenv.cfg",
+      "destino": ".venv"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip/_vendor/vendor.txt",
+      "destino": ".venv/Lib/site-packages/pip/_vendor"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip-24.3.1.dist-info/AUTHORS.txt",
+      "destino": ".venv/Lib/site-packages/pip-24.3.1.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip-24.3.1.dist-info/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/pip-24.3.1.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip-24.3.1.dist-info/entry_points.txt",
+      "destino": ".venv/Lib/site-packages/pip-24.3.1.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip-24.3.1.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/pip-24.3.1.dist-info"
+    },
+    {
+      "origem": "iNTRO/novo_arquivo.txt",
+      "destino": "iNTRO"
+    },
+    {
+      "origem": ".hen/executavel/arvore.json",
+      "destino": ".hen/executavel"
+    },
+    {
+      "origem": ".hen/executavel/arvore.txt",
+      "destino": ".hen/executavel"
+    },
+    {
+      "origem": ".hen/executavel/build/versioninfo.yml",
+      "destino": ".hen/executavel/build"
+    },
+    {
+      "origem": ".hen/executavel/build/work/cadastro/warn-cadastro.txt",
+      "destino": ".hen/executavel/build/work/cadastro"
+    },
+    {
+      "origem": ".hen/executavel/build/work/cadastro/xref-cadastro.html",
+      "destino": ".hen/executavel/build/work/cadastro"
+    },
+    {
+      "origem": ".hen/lixeira/logo.png",
+      "destino": ".hen/lixeira"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/PyInstaller/bootloader/images/icon-console.ico",
+      "destino": ".venv/Lib/site-packages/PyInstaller/bootloader/images"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/PyInstaller/bootloader/images/icon-windowed.ico",
+      "destino": ".venv/Lib/site-packages/PyInstaller/bootloader/images"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/altgraph-0.17.5.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/altgraph-0.17.5.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/jinja2-3.1.6.dist-info/entry_points.txt",
+      "destino": ".venv/Lib/site-packages/jinja2-3.1.6.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/jinja2-3.1.6.dist-info/licenses/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/jinja2-3.1.6.dist-info/licenses"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/markupsafe-3.0.4.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/markupsafe-3.0.4.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/markupsafe-3.0.4.dist-info/licenses/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/markupsafe-3.0.4.dist-info/licenses"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pefile-2024.8.26.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/pefile-2024.8.26.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pyinstaller-6.22.3.dist-info/entry_points.txt",
+      "destino": ".venv/Lib/site-packages/pyinstaller-6.22.3.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pyinstaller-6.22.3.dist-info/licenses/COPYING.txt",
+      "destino": ".venv/Lib/site-packages/pyinstaller-6.22.3.dist-info/licenses"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pyinstaller_hooks_contrib-2026.11.dist-info/entry_points.txt",
+      "destino": ".venv/Lib/site-packages/pyinstaller_hooks_contrib-2026.11.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pyinstaller_hooks_contrib-2026.11.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/pyinstaller_hooks_contrib-2026.11.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pyinstaller_versionfile/version_file_template.txt",
+      "destino": ".venv/Lib/site-packages/pyinstaller_versionfile"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pyinstaller_versionfile-3.1.0.dist-info/entry_points.txt",
+      "destino": ".venv/Lib/site-packages/pyinstaller_versionfile-3.1.0.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pywin32_ctypes-0.2.3.dist-info/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/pywin32_ctypes-0.2.3.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pywin32_ctypes-0.2.3.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/pywin32_ctypes-0.2.3.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pyyaml-6.0.5.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/pyyaml-6.0.5.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/launcher manifest.xml",
+      "destino": ".venv/Lib/site-packages/setuptools"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/setuptools/_vendor/autocommand-2.2.2.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/_vendor/jaraco/text/Lorem ipsum.txt",
+      "destino": ".venv/Lib/site-packages/setuptools/_vendor/jaraco/text"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/entry_points.txt",
+      "destino": ".venv/Lib/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/setuptools/_vendor/wheel-0.46.3.dist-info/licenses"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/config/distutils.schema.json",
+      "destino": ".venv/Lib/site-packages/setuptools/config"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools/config/setuptools.schema.json",
+      "destino": ".venv/Lib/site-packages/setuptools/config"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools-84.2.1.dist-info/entry_points.txt",
+      "destino": ".venv/Lib/site-packages/setuptools-84.2.1.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/setuptools-84.2.1.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/setuptools-84.2.1.dist-info"
+    },
+    {
+      "origem": "dist/logo.ico",
+      "destino": "dist"
+    },
+    {
+      "origem": ".hen/release/arvore.json",
+      "destino": ".hen/release"
+    },
+    {
+      "origem": ".hen/release/arvore.txt",
+      "destino": ".hen/release"
+    },
+    {
+      "origem": ".github/workflows/release-executavel.yml",
+      "destino": ".github/workflows"
+    },
+    {
+      "origem": ".hen/pacots_instal.json",
+      "destino": ".hen"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/cffi-2.1.1.dist-info/entry_points.txt",
+      "destino": ".venv/Lib/site-packages/cffi-2.1.1.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/cffi-2.1.1.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/cffi-2.1.1.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip/_vendor/bom.cdx.json",
+      "destino": ".venv/Lib/site-packages/pip/_vendor"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip/_vendor/cachecontrol/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/pip/_vendor/cachecontrol"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip/_vendor/distlib/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/pip/_vendor/distlib"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip/_vendor/idna/LICENSE.md",
+      "destino": ".venv/Lib/site-packages/pip/_vendor/idna"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip/_vendor/urllib3/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/pip/_vendor/urllib3"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip-26.3.1.dist-info/entry_points.txt",
+      "destino": ".venv/Lib/site-packages/pip-26.3.1.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/AUTHORS.txt",
+      "destino": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/cachecontrol"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/distlib/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/distlib"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+      "destino": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/idna"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/urllib3/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/pip-26.3.1.dist-info/licenses/src/pip/_vendor/urllib3"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pycparser/_c_ast.cfg",
+      "destino": ".venv/Lib/site-packages/pycparser"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pycparser-3.12.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/pycparser-3.12.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pynacl-1.6.2.dist-info/top_level.txt",
+      "destino": ".venv/Lib/site-packages/pynacl-1.6.2.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/pynacl-1.6.2.dist-info/licenses/licenses/LICENSE.libsodium.txt",
+      "destino": ".venv/Lib/site-packages/pynacl-1.6.2.dist-info/licenses/licenses"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/wheel-0.48.0.dist-info/entry_points.txt",
+      "destino": ".venv/Lib/site-packages/wheel-0.48.0.dist-info"
+    },
+    {
+      "origem": ".venv/Lib/site-packages/wheel-0.48.0.dist-info/licenses/LICENSE.txt",
+      "destino": ".venv/Lib/site-packages/wheel-0.48.0.dist-info/licenses"
+    }
+  ],
+  "release_externo": true,
+  "repo_externo": "cadastro",
+  "pasta_repo_externo": "D:\\pro-hende\\cadastro-release"
+}

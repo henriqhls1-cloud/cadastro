@@ -1,0 +1,395 @@
+[
+  {
+    "pasta": ".",
+    "arquivos": [
+      ".gitignore",
+      "CHANGELOG.md",
+      "README.md",
+      "VERSION",
+      "logo.ico",
+      "main.py",
+      "requirements.txt"
+    ],
+    "tem_init": false,
+    "tem_dados": true
+  },
+  {
+    "pasta": ".git",
+    "arquivos": [
+      "COMMIT_EDITMSG",
+      "HEAD",
+      "config",
+      "description",
+      "index"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/hooks",
+    "arquivos": [
+      "applypatch-msg.sample",
+      "commit-msg.sample",
+      "fsmonitor-watchman.sample",
+      "post-update.sample",
+      "pre-applypatch.sample",
+      "pre-commit.sample",
+      "pre-merge-commit.sample",
+      "pre-push.sample",
+      "pre-rebase.sample",
+      "pre-receive.sample",
+      "prepare-commit-msg.sample",
+      "push-to-checkout.sample",
+      "sendemail-validate.sample",
+      "update.sample"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/info",
+    "arquivos": [
+      "exclude"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/logs",
+    "arquivos": [
+      "HEAD"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/logs/refs/heads",
+    "arquivos": [
+      "main"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/0d",
+    "arquivos": [
+      "a25f2ac365776281122e8222158382065040a6"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/0e",
+    "arquivos": [
+      "72fd5d7effbb665bd820361a83d66c5120f403"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/12",
+    "arquivos": [
+      "6fd4b50808e01e32af148125c77407bf20bbe8"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/27",
+    "arquivos": [
+      "597633c61fabfa69564265f51c08fb171e5d5b"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/2c",
+    "arquivos": [
+      "0165bd9c86eb7214a5371a65c9bdb15a376d41"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/2f",
+    "arquivos": [
+      "7292d0901b002071ec05a1b6f78ffec474647f"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/36",
+    "arquivos": [
+      "65b74f087245bfae8343deb070185e94b73898",
+      "d8af92d44958908d98ef9880cf3c80d5721a12"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/37",
+    "arquivos": [
+      "a40e529fbbbbc458f89eac1671bbbbc06b2224"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/39",
+    "arquivos": [
+      "35dce90f8c884a2d2761abb66b9c8a86917c62"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/3a",
+    "arquivos": [
+      "3fa9157374a371f7664bfa307fada3e8361022"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/3f",
+    "arquivos": [
+      "1540c14898b51bd0c326dd7bfdfaadc432c93e"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/4b",
+    "arquivos": [
+      "078fa288b6c4484773248a82f58716329df941"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/52",
+    "arquivos": [
+      "b4c56dff0f5cf6d4a899cef0ae9424132ca582"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/5f",
+    "arquivos": [
+      "a2fa3736fc87e975046dbe8f93b29c0fd531e1"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/60",
+    "arquivos": [
+      "6f0305a20ac376186199e4d5ffb5514fea8baa"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/6f",
+    "arquivos": [
+      "4f255f13b1dffe73392b7f63656b3582a88f79"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/71",
+    "arquivos": [
+      "982709281b7c02c4a03686a20f60ae87030f89"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/79",
+    "arquivos": [
+      "572216e9f2062e7bc7cc3e4c805b3da9b7bf65"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/83",
+    "arquivos": [
+      "08b63aeaef646da70039c43a21acaf0adcc095"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/85",
+    "arquivos": [
+      "b4b3fa4e42db00298e509982e1accabed0d120"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/8b",
+    "arquivos": [
+      "137891791fe96927ad78e64b0aad7bded08bdc"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/8e",
+    "arquivos": [
+      "a4e98fb623016fc066dbbdeaa24a5721a6fed9"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/95",
+    "arquivos": [
+      "134281ffed32a3ecec745ade4d8294b13d92f6"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/c0",
+    "arquivos": [
+      "c1f753f37120795ccbdc88ab5c993ee61b5a83"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/c3",
+    "arquivos": [
+      "0181f6b8c2d10ef7a1290af89ed0ae5b4c38b2"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/c6",
+    "arquivos": [
+      "29ebb60de22043cd30c5e91e2838ffda383067"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/cc",
+    "arquivos": [
+      "b0290ce8712519b1543fedd60b42562000e967"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/d5",
+    "arquivos": [
+      "5954cbf304d99121498ae47aa87ec6be0b6986"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/d9",
+    "arquivos": [
+      "e605f4e8afd4fe676cd30e334395d4cd8924ce"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/da",
+    "arquivos": [
+      "cff4904c1a9750fdcb9e896c3d42d39d24d674"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/e0",
+    "arquivos": [
+      "346f9e10ec9da5e57e8e39b5a7baa6e137a565"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/e1",
+    "arquivos": [
+      "17a3d6510bab6ea6d702ed74aa67b5c46a25e6"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/e6",
+    "arquivos": [
+      "9de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/ee",
+    "arquivos": [
+      "48e81ec0595fd1310dabde423e2d9b49b1d545",
+      "9905ada8745f899e0f9ddcd61ad80d38ccb8e6"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/f1",
+    "arquivos": [
+      "568ec1a4daf889f3dfff9f9419c34049d466e3"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/f9",
+    "arquivos": [
+      "d52e612cbb90a8ef123f04209ee45eb0b61f6f"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/objects/fc",
+    "arquivos": [
+      "4afb9648edda53f2b07f670c6741fb6ef88e72"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".git/refs/heads",
+    "arquivos": [
+      "main"
+    ],
+    "tem_init": false,
+    "tem_dados": false
+  },
+  {
+    "pasta": ".github/workflows",
+    "arquivos": [
+      "release-executavel.yml"
+    ],
+    "tem_init": false,
+    "tem_dados": true
+  },
+  {
+    "pasta": "iNTRO",
+    "arquivos": [
+      "novo_arquivo.txt"
+    ],
+    "tem_init": false,
+    "tem_dados": true
+  }
+]

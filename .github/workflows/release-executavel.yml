@@ -1,0 +1,75 @@
+name: Build e release do executável
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Instalar dependências do projeto
+        shell: pwsh
+        run: |
+          if (Test-Path '.hen/release/requirements.txt') { python -m pip install -r '.hen/release/requirements.txt' }
+          python -m pip install pyinstaller pyinstaller-versionfile
+      - name: Gerar executável
+        run: python .hen/release/build_ci.py
+      - name: Publicar release
+        uses: softprops/action-gh-release@v2
+        with:
+          token: ${{ secrets.RELEASE_EXTERN_TOKEN }}
+          repository: "henriqhls1-cloud/cadastro-release"
+          files: "dist/cadastro.exe"
+      - name: Checkout do README público
+        uses: actions/checkout@v4
+        with:
+          repository: "henriqhls1-cloud/cadastro-release"
+          token: ${{ secrets.RELEASE_EXTERN_TOKEN }}
+          path: .release-public
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Atualizar e publicar links no README público
+        shell: pwsh
+        env:
+          HEN_RELEASE_TAG: ${{ github.ref_name }}
+          HEN_RELEASE_REPOSITORY: "henriqhls1-cloud/cadastro-release"
+          HEN_RELEASE_EXECUTABLE: "cadastro.exe"
+          HEN_RELEASE_TITLE: "cadastro"
+        run: |
+          python .hen/release/atualizar_readme.py `
+            --readme .release-public/README.md `
+            --repository "$env:HEN_RELEASE_REPOSITORY" `
+            --executable "$env:HEN_RELEASE_EXECUTABLE" `
+            --tag "$env:HEN_RELEASE_TAG" `
+            --title "$env:HEN_RELEASE_TITLE"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          git -C .release-public add -- README.md
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          git -C .release-public diff --cached --quiet
+          $diffStatus = $LASTEXITCODE
+          if ($diffStatus -eq 1) {
+            git -C .release-public config user.name "github-actions[bot]"
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            git -C .release-public config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            git -C .release-public commit -m "docs: update release download links"
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            $branch = git -C .release-public branch --show-current
+            if ($LASTEXITCODE -ne 0 -or -not $branch) { throw "Could not determine public repository branch." }
+            git -C .release-public push origin "HEAD:$branch"
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          } elseif ($diffStatus -ne 0) {
+            exit $diffStatus
+          }

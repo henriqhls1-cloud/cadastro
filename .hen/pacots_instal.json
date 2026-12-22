@@ -1,0 +1,22 @@
+{
+  "PyNaCl": {
+    "versao": "1.6.2",
+    "instalado_em": "2026-12-21T09:13:42"
+  },
+  "cffi": {
+    "versao": "2.1.1",
+    "instalado_em": "2026-12-21T09:13:42"
+  },
+  "pycparser": {
+    "versao": "3.12",
+    "instalado_em": "2026-12-21T09:13:42"
+  },
+  "pip": {
+    "versao": "26.3.1",
+    "instalado_em": "2026-12-21T09:15:22"
+  },
+  "wheel": {
+    "versao": "0.48.0",
+    "instalado_em": "2026-12-21T09:15:22"
+  }
+}

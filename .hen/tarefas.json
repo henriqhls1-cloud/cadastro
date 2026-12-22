@@ -1,0 +1,12 @@
+[
+  {
+    "atalho": "F2",
+    "nome": "main",
+    "tipo": "comando",
+    "comando": "python main.py",
+    "diretorio": "$PROJETO",
+    "descricao": "",
+    "mostrar_terminal": true,
+    "pausar": false
+  }
+]

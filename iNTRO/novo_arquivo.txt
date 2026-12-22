@@ -1,0 +1,6 @@
+# iNTRO/novo_arquivo.txt
+# ─────────────────/───────────────────────
+# hen-IDE feita por Brasil!
+# ───────────────────────/─────────────────
+
+cadastro-loja

@@ -1,0 +1,45 @@
+{
+  "main.py": {
+    "linguagem": "python",
+    "linhas": 11,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "main",
+        "params": [],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  },
+  "README.md": {
+    "linguagem": "md",
+    "linhas": 5,
+    "classes": [],
+    "funcoes": [],
+    "imports_locais": [],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  },
+  "requirements.txt": {
+    "linguagem": "txt",
+    "linhas": 0,
+    "classes": [],
+    "funcoes": [],
+    "imports_locais": [],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  },
+  "iNTRO\\novo_arquivo.txt": {
+    "linguagem": "txt",
+    "linhas": 6,
+    "classes": [],
+    "funcoes": [],
+    "imports_locais": [],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  }
+}
